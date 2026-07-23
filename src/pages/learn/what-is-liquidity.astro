@@ -1,97 +1,265 @@
 ---
 import LessonLayout from "../../layouts/LessonLayout.astro";
 import NextLessonCard from "../../components/NextLessonCard.astro";
-import LiquidityDiagram from "../../assets/illustrations/liquidity.svg";
 ---
 
 <LessonLayout
     title="What is Liquidity?"
-    description="Understand why liquidity drives market movement and how institutions use it."
+    description="Learn why liquidity drives the financial markets, where it forms, and how Smart Money uses it to enter and exit positions."
     difficulty="Beginner"
-    readTime="6 min"
+    readTime="7 min"
 >
 
+    <!-- Introduction -->
+
+    <section>
+
+        <p class="lesson-intro">
+
+            Every movement in the market is driven by orders. Before institutions
+            can buy or sell large positions, they first need enough opposing
+            orders to fill those trades. These pools of pending orders are known
+            as <strong>liquidity</strong>, and they are one of the biggest reasons
+            price moves the way it does.
+
+        </p>
+
+    </section>
+
+    <!-- In One Sentence -->
+
+    <section class="lesson-summary">
+
+        <h2>📖 In One Sentence</h2>
+
+        <p>
+
+            <strong>Liquidity</strong> is a collection of pending buy or sell
+            orders that institutions seek before making significant market moves.
+
+        </p>
+
+    </section>
+
+    <!-- Learning Objectives -->
 
     <section>
 
         <h2>Learning Objectives</h2>
 
         <ul>
-            <li>Understand liquidity.</li>
+
+            <li>Understand what liquidity is.</li>
+
             <li>Identify buy-side and sell-side liquidity.</li>
+
             <li>Recognise liquidity sweeps.</li>
-            <li>Improve entry timing.</li>
+
+            <li>Learn why institutions target liquidity.</li>
+
         </ul>
 
     </section>
+
+    <!-- Definition -->
 
     <section>
 
         <h2>Definition</h2>
 
         <p>
-            Liquidity refers to areas where stop-loss orders and pending orders are concentrated. These areas provide the volume needed for large market participants to enter and exit positions.
+
+            Liquidity refers to areas where many traders have placed pending
+            orders or stop losses. These areas provide institutions with enough
+            volume to execute large trades without causing excessive price
+            movement.
+
+        </p>
+
+        <p>
+
+            Retail traders often place stop losses above swing highs and below
+            swing lows. Institutions know this and frequently push price into
+            these areas before reversing.
+
         </p>
 
     </section>
 
-    <section>
+    <!-- Example -->
 
-        <h2>Types of Liquidity</h2>
+    <section class="lesson-hero-card">
 
-        <h3>Buy-side Liquidity</h3>
+        <img
+            src="/images/liquidity.png"
+            alt="Liquidity Sweep Example"
+            class="lesson-image"
+        />
 
-        <p>
-            Found above previous highs and equal highs where buy stop orders accumulate.
+         <p class="image-caption">
+
+            Figure 1. Example of liquidity resting above previous equal highs and below previous equal lows, where institutions seek orders before making significant market moves.
+
         </p>
 
-        <h3>Sell-side Liquidity</h3>
+        <div class="hero-content">
 
-        <p>
-            Found below previous lows and equal lows where sell stop orders accumulate.
-        </p>
+            <h2>Liquidity Sweep</h2>
+
+            <p>
+
+                Price briefly moves above a previous high to trigger buy-side
+                liquidity before reversing lower. This provides institutions
+                with the liquidity required to enter large sell positions.
+
+            </p>
+
+        </div>
 
     </section>
+
+    <!-- Why It Matters -->
 
     <section>
 
         <h2>Why Liquidity Matters</h2>
 
         <p>
-            Markets frequently move toward liquidity before continuing or reversing. Understanding where liquidity exists helps traders avoid entering trades just before stop hunts occur.
+
+            Institutions cannot simply enter massive positions whenever they
+            want. They need enough buyers or sellers on the opposite side of
+            their trades.
+
+        </p>
+
+        <p>
+
+            Liquidity provides those counterparties, making it one of the most
+            important concepts in Smart Money trading.
+
         </p>
 
     </section>
+
+    <!-- Types -->
+
+    <section>
+
+        <h2>Types of Liquidity</h2>
+
+        <h3>📈 Buy-Side Liquidity (BSL)</h3>
+
+        <p>
+
+            Buy-side liquidity is found above previous highs. It consists mainly
+            of buy stop orders and short sellers' stop losses.
+
+        </p>
+
+        <h3>📉 Sell-Side Liquidity (SSL)</h3>
+
+        <p>
+
+            Sell-side liquidity is found below previous lows. It contains sell
+            stop orders and long traders' stop losses.
+
+        </p>
+
+    </section>
+
+    <!-- Checklist -->
+
+    <section>
+
+        <h2>How to Identify Liquidity</h2>
+
+        <div class="lesson-checklist">
+
+            <div>✅ Equal highs or equal lows.</div>
+
+            <div>✅ Previous swing highs and lows.</div>
+
+            <div>✅ Consolidation ranges.</div>
+
+            <div>✅ Trendline highs and lows.</div>
+
+            <div>✅ Psychological round numbers.</div>
+
+        </div>
+
+    </section>
+
+    <!-- Mistakes -->
 
     <section>
 
         <h2>Common Mistakes</h2>
 
-        <ul>
-            <li>Believing every breakout is genuine.</li>
-            <li>Ignoring equal highs and equal lows.</li>
-            <li>Trading directly into liquidity.</li>
-        </ul>
+        <div class="lesson-warning">
+
+            <ul>
+
+                <li>Buying directly into buy-side liquidity.</li>
+
+                <li>Selling directly into sell-side liquidity.</li>
+
+                <li>Ignoring higher timeframe liquidity.</li>
+
+                <li>Assuming every liquidity sweep leads to a reversal.</li>
+
+            </ul>
+
+        </div>
 
     </section>
+
+    <!-- Takeaways -->
 
     <section>
 
         <h2>Key Takeaways</h2>
 
         <ul>
-            <li>Liquidity explains many market movements.</li>
-            <li>Always identify liquidity before looking for entries.</li>
-            <li>Liquidity should be combined with market structure.</li>
+
+            <li>Liquidity is where large numbers of orders accumulate.</li>
+
+            <li>Institutions often move price towards liquidity.</li>
+
+            <li>Liquidity sweeps frequently occur before major moves.</li>
+
+            <li>Always combine liquidity with BOS, CHoCH and Order Blocks.</li>
+
         </ul>
+
+    </section>
+
+    <!-- Practice -->
+
+    <section class="lesson-cta">
+
+        <h2>Practice Finding Liquidity</h2>
+
+        <p>
+
+            Open your charts and mark every obvious swing high and swing low.
+            Observe how often price moves into those areas before continuing or
+            reversing.
+
+        </p>
+
+        <a href="/broker" class="primary-button">
+
+            Open a Demo Trading Account →
+
+        </a>
 
     </section>
 
     <NextLessonCard
         slot="nextLesson"
-        title="What is an Order Block?"
-        description="Learn how institutions create high-probability trading zones."
-        href="/learn/what-is-order-block"
+        title="What is a Fair Value Gap?"
+        description="Learn how Fair Value Gaps form and why institutions often revisit these price imbalances."
+        href="/learn/what-is-fvg"
     />
 
 </LessonLayout>

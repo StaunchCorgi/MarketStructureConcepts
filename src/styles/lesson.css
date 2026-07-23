@@ -217,3 +217,144 @@
     box-shadow: 0 10px 30px rgba(0,0,0,.15);
     border: 1px solid #ddd;
 }
+.lesson-conversion{
+
+    margin-top:5rem;
+
+    text-align:center;
+
+    padding:4rem 2rem;
+
+    border-radius:24px;
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+
+    color:white;
+
+    box-shadow:0 25px 60px rgba(37,99,235,.35);
+
+}
+
+.conversion-icon{
+
+    font-size:4rem;
+
+    margin-bottom:1rem;
+
+}
+
+.conversion-tag{
+
+    display:inline-block;
+
+    background:rgba(255,255,255,.2);
+
+    padding:.5rem 1rem;
+
+    border-radius:999px;
+
+    font-size:.85rem;
+
+    font-weight:700;
+
+    letter-spacing:.08em;
+
+    margin-bottom:1.5rem;
+
+}
+
+.lesson-conversion h2{
+
+    color:white;
+
+    font-size:2.3rem;
+
+    margin-bottom:1rem;
+
+}
+
+.lesson-conversion p{
+
+    color:rgba(255,255,255,.92);
+
+    max-width:650px;
+
+    margin:1rem auto;
+
+    line-height:1.8;
+
+}
+
+.conversion-features{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:1rem;
+
+    max-width:650px;
+
+    margin:2.5rem auto;
+
+}
+
+.conversion-features div{
+
+    background:rgba(255,255,255,.12);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:12px;
+
+    padding:1rem;
+
+    font-weight:600;
+
+}
+
+.conversion-button{
+
+    display:inline-block;
+
+    margin-top:1rem;
+
+    background:white;
+
+    color:#2563eb;
+
+    padding:1.2rem 2.5rem;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    font-size:1.1rem;
+
+    transition:.25s;
+
+}
+
+.conversion-button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+}
+
+.conversion-note{
+
+    margin-top:1.5rem;
+
+    opacity:.85;
+
+    font-size:.9rem;
+
+}

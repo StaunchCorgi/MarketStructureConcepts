@@ -1,0 +1,259 @@
+---
+import LessonLayout from "../../layouts/LessonLayout.astro";
+import NextLessonCard from "../../components/NextLessonCard.astro";
+---
+
+<LessonLayout
+    title="What is a Fair Value Gap (FVG)?"
+    description="Learn what a Fair Value Gap is, how price imbalances are created, and why traders use them to identify high-probability retracement zones."
+    difficulty="Intermediate"
+    readTime="8 min"
+>
+
+    <!-- Introduction -->
+
+    <section>
+
+        <p class="lesson-intro">
+
+            Markets do not always move in an orderly fashion. When institutions
+            aggressively buy or sell, price can move so quickly that it leaves
+            behind an imbalance where very little trading takes place.
+            This imbalance is known as a <strong>Fair Value Gap (FVG)</strong>.
+
+        </p>
+
+    </section>
+
+    <!-- Summary -->
+
+    <section class="lesson-summary">
+
+        <h2>📖 In One Sentence</h2>
+
+        <p>
+
+            A <strong>Fair Value Gap (FVG)</strong> is a price imbalance created
+            by a strong impulsive move, leaving an area that price often revisits
+            before continuing in the original direction.
+
+        </p>
+
+    </section>
+
+    <!-- Objectives -->
+
+    <section>
+
+        <h2>Learning Objectives</h2>
+
+        <ul>
+
+            <li>Understand what a Fair Value Gap is.</li>
+
+            <li>Recognise bullish and bearish Fair Value Gaps.</li>
+
+            <li>Learn why price often returns to fill imbalances.</li>
+
+            <li>Use Fair Value Gaps together with BOS, CHoCH and Order Blocks.</li>
+
+        </ul>
+
+    </section>
+
+    <!-- Definition -->
+
+    <section>
+
+        <h2>Definition</h2>
+
+        <p>
+
+            A <strong>Fair Value Gap</strong> is an imbalance in price caused by
+            a strong impulsive move. During this move, price travels so quickly
+            that one side of the market has little opportunity to trade.
+
+        </p>
+
+        <p>
+
+            Because of this imbalance, price frequently retraces into the gap
+            before continuing in the original direction. Traders use these
+            retracements as potential entry opportunities.
+
+        </p>
+
+    </section>
+
+    <!-- Chart -->
+
+    <section class="lesson-hero-card">
+
+        <img
+            src="/images/fvg.png"
+            alt="Fair Value Gap Example"
+            class="lesson-image"
+        />
+         Figure 1. A Bullish Fair Value Gap (FVG) where price leaves an imbalance before retracing into the gap and continuing higher.
+
+        <div class="hero-content">
+
+            <h2>Fair Value Gap</h2>
+
+            <p>
+
+                Price leaves behind an imbalance after an aggressive bullish
+                move. The highlighted gap becomes an area where traders expect
+                price to retrace before continuing higher.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Why -->
+
+    <section>
+
+        <h2>Why Fair Value Gaps Matter</h2>
+
+        <p>
+
+            Institutions rarely enter all of their positions at a single price.
+            Strong market moves often leave behind inefficiencies that the market
+            later revisits.
+
+        </p>
+
+        <p>
+
+            Rather than chasing price, many traders wait for a retracement into
+            a Fair Value Gap before looking for confirmation to enter.
+
+        </p>
+
+    </section>
+
+    <!-- Types -->
+
+    <section>
+
+        <h2>Bullish vs Bearish Fair Value Gaps</h2>
+
+        <h3>📈 Bullish Fair Value Gap</h3>
+
+        <p>
+
+            Forms after a strong bullish impulse. Traders watch for price to
+            retrace into the gap before looking for buying opportunities.
+
+        </p>
+
+        <h3>📉 Bearish Fair Value Gap</h3>
+
+        <p>
+
+            Forms after a strong bearish impulse. Traders watch for price to
+            retrace into the gap before looking for selling opportunities.
+
+        </p>
+
+    </section>
+
+    <!-- Checklist -->
+
+    <section>
+
+        <h2>How to Identify a Valid Fair Value Gap</h2>
+
+        <div class="lesson-checklist">
+
+            <div>✅ Strong displacement creates the gap.</div>
+
+            <div>✅ Three-candle imbalance is visible.</div>
+
+            <div>✅ Market structure supports the trade direction.</div>
+
+            <div>✅ Higher timeframe bias aligns with the setup.</div>
+
+            <div>✅ Confluence with liquidity or an Order Block.</div>
+
+        </div>
+
+    </section>
+
+    <!-- Mistakes -->
+
+    <section>
+
+        <h2>Common Mistakes</h2>
+
+        <div class="lesson-warning">
+
+            <ul>
+
+                <li>Trading every Fair Value Gap without context.</li>
+
+                <li>Ignoring higher timeframe market structure.</li>
+
+                <li>Entering before price confirms the reaction.</li>
+
+                <li>Assuming every gap will be completely filled.</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Takeaways -->
+
+    <section>
+
+        <h2>Key Takeaways</h2>
+
+        <ul>
+
+            <li>Fair Value Gaps represent price imbalances.</li>
+
+            <li>Price often revisits imbalances before continuing.</li>
+
+            <li>Not every gap is a trading opportunity.</li>
+
+            <li>Combine FVGs with BOS, CHoCH, Liquidity and Order Blocks.</li>
+
+        </ul>
+
+    </section>
+
+    <!-- Practice -->
+
+    <section class="lesson-cta">
+
+        <h2>Practice Finding Fair Value Gaps</h2>
+
+        <p>
+
+            Open a chart and identify strong impulsive moves. Look for the
+            three-candle imbalance they create, then observe how price reacts
+            when it later returns to that area.
+
+        </p>
+
+        <a href="/broker" class="primary-button">
+
+            Open a Demo Trading Account →
+
+        </a>
+
+    </section>
+
+    <NextLessonCard
+        slot="nextLesson"
+        title="How to Build a Trading Plan"
+        description="Bring together market structure, liquidity, Order Blocks and Fair Value Gaps into a complete trading process."
+        href="/learn/how-to-build-a-trading-plan"
+    />
+
+</LessonLayout>

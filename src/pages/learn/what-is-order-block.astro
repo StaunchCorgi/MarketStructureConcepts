@@ -1,108 +1,265 @@
 ---
 import LessonLayout from "../../layouts/LessonLayout.astro";
-import OrderBlockDiagram from "../../assets/illustrations/order-block.svg";
+import NextLessonCard from "../../components/NextLessonCard.astro";
 ---
 
 <LessonLayout
     title="What is an Order Block?"
-    description="Learn how institutional buying and selling create high-probability trading opportunities."
-    difficulty="Intermediate"
+    description="Learn what an Order Block is, why institutions create them, and how to use them to find high-probability trade entries."
+    difficulty="Beginner"
     readTime="7 min"
 >
 
+    <!-- Introduction -->
+
+    <section>
+
+        <p class="lesson-intro">
+
+            Every major move in the market begins somewhere. Before institutions
+            push price aggressively higher or lower, they often accumulate their
+            positions within a small area of consolidation. These areas become
+            known as <strong>Order Blocks</strong> and frequently act as powerful
+            support or resistance when price returns.
+
+        </p>
+
+    </section>
+
+    <!-- In One Sentence -->
+
+    <section class="lesson-summary">
+
+        <h2>📖 In One Sentence</h2>
+
+        <p>
+
+            An <strong>Order Block</strong> is the final opposing candle before
+            a strong impulsive move that breaks market structure.
+
+        </p>
+
+    </section>
+
+    <!-- Learning Objectives -->
 
     <section>
 
         <h2>Learning Objectives</h2>
 
         <ul>
+
             <li>Understand what an Order Block is.</li>
+
             <li>Identify bullish and bearish Order Blocks.</li>
-            <li>Learn how to use Order Blocks responsibly.</li>
+
+            <li>Recognise institutional buying and selling zones.</li>
+
+            <li>Learn how Order Blocks fit into an SMC trading plan.</li>
+
         </ul>
 
     </section>
+
+    <!-- Definition -->
 
     <section>
 
         <h2>Definition</h2>
 
         <p>
-            An Order Block is the final opposing candle before a strong impulsive move that breaks market structure. It often represents an area where institutions previously accumulated orders.
+
+            An <strong>Order Block</strong> is the last bullish or bearish candle
+            before price makes an impulsive move that breaks structure.
+
         </p>
-
-    </section>
-
-    <section>
-
-        <h2>Bullish Order Block</h2>
 
         <p>
-            The final bearish candle before a strong bullish move. Traders often monitor this area for future buying opportunities.
+
+            These candles often represent areas where institutions accumulated
+            large positions before driving the market in one direction.
+
         </p>
-
-    </section>
-
-    <section>
-
-        <h2>Bearish Order Block</h2>
 
         <p>
-            The final bullish candle before a strong bearish move. Traders monitor this zone for potential selling opportunities.
+
+            When price revisits an Order Block, traders look for confirmation
+            that institutions are defending the area before entering a trade.
+
         </p>
 
     </section>
 
-    <section>
+    <!-- Chart -->
 
-        <h2>Checklist</h2>
+    <section class="lesson-hero-card">
 
-        <ul>
-            <li>Liquidity has been swept.</li>
-            <li>A BOS or CHoCH has occurred.</li>
-            <li>Strong displacement is present.</li>
-            <li>Price returns to the Order Block.</li>
-            <li>Entry confirmation is received.</li>
-        </ul>
+        <img
+            src="/images/ob.png"
+            alt="Bullish Order Block Example"
+            class="lesson-image"
+        />
+
+        <div class="hero-content">
+
+            <h2>Order Block</h2>
+
+            <p>
+
+                The highlighted candle is the final bearish candle before
+                buyers aggressively pushed price higher and broke market
+                structure. This area later becomes a potential demand zone.
+
+            </p>
+
+        </div>
 
     </section>
+
+    <!-- Why It Matters -->
+
+    <section>
+
+        <h2>Why Order Blocks Matter</h2>
+
+        <p>
+
+            Institutions cannot execute all of their orders at one price.
+            Instead, they gradually accumulate positions before creating a
+            strong move that often leaves retail traders behind.
+
+        </p>
+
+        <p>
+
+            By identifying these areas, traders can anticipate where price may
+            react when it returns, giving them higher-probability entry
+            opportunities.
+
+        </p>
+
+    </section>
+
+    <!-- Types -->
+
+    <section>
+
+        <h2>Bullish vs Bearish Order Blocks</h2>
+
+        <h3>📈 Bullish Order Block</h3>
+
+        <p>
+
+            A Bullish Order Block is the final bearish candle before a strong
+            bullish impulse. It often acts as support when price revisits the
+            area.
+
+        </p>
+
+        <h3>📉 Bearish Order Block</h3>
+
+        <p>
+
+            A Bearish Order Block is the final bullish candle before a strong
+            bearish impulse. It often acts as resistance on future retests.
+
+        </p>
+
+    </section>
+
+    <!-- Checklist -->
+
+    <section>
+
+        <h2>How to Identify a Valid Order Block</h2>
+
+        <div class="lesson-checklist">
+
+            <div>✅ A strong impulsive move follows the candle.</div>
+
+            <div>✅ The move breaks market structure.</div>
+
+            <div>✅ Price leaves the area with clear displacement.</div>
+
+            <div>✅ The Order Block aligns with the higher timeframe bias.</div>
+
+            <div>✅ Additional confluence such as liquidity or Fair Value Gaps.</div>
+
+        </div>
+
+    </section>
+
+    <!-- Mistakes -->
 
     <section>
 
         <h2>Common Mistakes</h2>
 
-        <ul>
-            <li>Treating every candle as an Order Block.</li>
-            <li>Ignoring market structure.</li>
-            <li>Entering without confirmation.</li>
-        </ul>
+        <div class="lesson-warning">
+
+            <ul>
+
+                <li>Marking every candle as an Order Block.</li>
+
+                <li>Ignoring higher timeframe market structure.</li>
+
+                <li>Entering immediately without confirmation.</li>
+
+                <li>Trading against the prevailing trend.</li>
+
+            </ul>
+
+        </div>
 
     </section>
+
+    <!-- Takeaways -->
 
     <section>
 
         <h2>Key Takeaways</h2>
 
         <ul>
-            <li>Order Blocks are areas of interest.</li>
-            <li>Always combine them with liquidity and structure.</li>
+
+            <li>Order Blocks represent areas of institutional activity.</li>
+
+            <li>Not every candle qualifies as an Order Block.</li>
+
+            <li>Always combine Order Blocks with market structure.</li>
+
             <li>Wait for confirmation before entering a trade.</li>
+
         </ul>
 
     </section>
 
-    <section>
+    <!-- Practice -->
 
-        <h2>Congratulations!</h2>
+    <section class="lesson-cta">
 
-        <p>
-            You've completed the introductory Smart Money Concepts lessons. Continue practising these concepts on live charts before risking real capital.
-        </p>
+        <h2>Practice Finding Order Blocks</h2>
 
         <p>
-            Return to the Learn page and explore future lessons as Blue Nation Academy continues to grow.
+
+            Open your charts and identify strong impulsive moves. Mark the final
+            opposing candle before each move and observe how price reacts when
+            it revisits that area.
+
         </p>
+
+        <a href="/broker" class="primary-button">
+
+            Open a Demo Trading Account →
+
+        </a>
 
     </section>
+
+    <NextLessonCard
+        slot="nextLesson"
+        title="Why Liquidity Matters"
+        description="Discover why liquidity drives the market and why institutions target areas where traders place their stop losses."
+        href="/learn/what-is-liquidity"
+    />
 
 </LessonLayout>
