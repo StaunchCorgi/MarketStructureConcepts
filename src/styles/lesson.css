@@ -1,3 +1,4 @@
+
 .lesson{
     padding:4rem 0 6rem;
     background:var(--background);
@@ -206,4 +207,13 @@
     margin:0;
 
     padding-left:1.2rem;
+}
+.lesson-image {
+    width: 100%;
+    max-width: 500px;   /* Reduce from 900px */
+    display: block;
+    margin: 2rem auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+    border: 1px solid #ddd;
 }
