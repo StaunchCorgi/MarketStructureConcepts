@@ -1,0 +1,255 @@
+/* ===================================
+COURSE PROGRESS
+=================================== */
+
+.course-progress{
+
+    padding:5rem 0;
+
+}
+
+.progress-header{
+
+    text-align:center;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.section-badge{
+
+    display:inline-block;
+
+    padding:.5rem 1rem;
+
+    border-radius:999px;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    font-weight:700;
+
+    margin-bottom:1rem;
+
+}
+
+.progress-card{
+
+    margin:3rem auto;
+
+    max-width:900px;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:2rem;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.progress-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:1.5rem;
+
+    flex-wrap:wrap;
+
+}
+
+.progress-info p{
+
+    color:#64748b;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:14px;
+
+    background:#e2e8f0;
+
+    border-radius:999px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(90deg,#2563eb,#60a5fa);
+
+}
+
+.progress-percentage{
+
+    margin-top:1rem;
+
+    font-weight:700;
+
+    color:#2563eb;
+
+}
+
+.lesson-progress{
+
+    margin-top:4rem;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    gap:0;
+
+    flex-wrap:nowrap;
+
+}
+
+.connector{
+
+    flex:1;
+
+    height:4px;
+
+    background:#dbeafe;
+
+    margin-top:32px;
+
+    min-width:30px;
+
+}
+
+.lesson-node{
+
+    width:170px;
+
+    text-decoration:none;
+
+    text-align:center;
+
+    color:inherit;
+
+}
+
+.lesson-number{
+
+    width:64px;
+
+    height:64px;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:1.3rem;
+
+    font-weight:bold;
+
+    background:#e2e8f0;
+
+    color:#334155;
+
+    transition:.25s;
+
+}
+
+.lesson-node.active .lesson-number{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.lesson-node:hover .lesson-number{
+
+    transform:translateY(-4px);
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.lesson-node h4{
+
+    margin:1rem 0 .4rem;
+
+    font-size:1rem;
+
+}
+
+.lesson-node span{
+
+    color:#64748b;
+
+    font-size:.9rem;
+
+}
+
+/* Mobile */
+
+@media(max-width:992px){
+
+.lesson-progress{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.connector{
+
+    width:4px;
+
+    height:40px;
+
+    margin:0;
+
+    min-width:4px;
+
+}
+
+.lesson-node{
+
+    width:100%;
+
+    max-width:320px;
+
+}
+
+.progress-info{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:.5rem;
+
+}
+
+}
