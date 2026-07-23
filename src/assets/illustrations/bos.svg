@@ -1,0 +1,153 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="500"
+    height="320"
+    viewBox="0 0 500 320">
+
+    <!-- Background -->
+    <rect
+        width="500"
+        height="320"
+        rx="20"
+        fill="#FFFFFF"
+        stroke="#E5E7EB"
+        stroke-width="1"/>
+
+    <!-- Title -->
+    <text
+        x="250"
+        y="38"
+        text-anchor="middle"
+        font-family="Inter, Arial, sans-serif"
+        font-size="22"
+        font-weight="700"
+        fill="#111827">
+        BREAK OF STRUCTURE
+    </text>
+
+    <!-- Previous Swing High Label -->
+    <text
+        x="270"
+        y="85"
+        text-anchor="middle"
+        font-family="Inter, Arial, sans-serif"
+        font-size="12"
+        font-weight="600"
+        fill="#6B7280">
+        Previous High
+    </text>
+
+    <!-- Dashed Swing Level -->
+    <line
+        x1="70"
+        y1="100"
+        x2="430"
+        y2="100"
+        stroke="#CBD5E1"
+        stroke-width="2"
+        stroke-dasharray="6 6"/>
+
+    <!-- Price Path -->
+    <polyline
+        points="
+        70,220
+        120,180
+        170,210
+        220,140
+        270,100
+        320,150
+        370,70
+        430,110"
+        fill="none"
+        stroke="#2563EB"
+        stroke-width="6"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+    <!-- Swing Points -->
+    <circle cx="220" cy="140" r="6" fill="#2563EB"/>
+    <circle cx="270" cy="100" r="7" fill="#2563EB"/>
+    <circle cx="370" cy="70" r="7" fill="#16A34A"/>
+
+    <!-- HH Label -->
+    <text
+        x="370"
+        y="52"
+        text-anchor="middle"
+        font-family="Inter, Arial, sans-serif"
+        font-size="12"
+        font-weight="700"
+        fill="#16A34A">
+        HH
+    </text>
+
+    <!-- BOS Arrow -->
+    <line
+        x1="280"
+        y1="82"
+        x2="355"
+        y2="82"
+        stroke="#16A34A"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+    <polygon
+        points="355,82 344,76 344,88"
+        fill="#16A34A"/>
+
+    <!-- BOS Badge -->
+    <rect
+        x="305"
+        y="110"
+        width="72"
+        height="30"
+        rx="15"
+        fill="#16A34A"/>
+
+    <text
+        x="341"
+        y="130"
+        text-anchor="middle"
+        font-family="Inter, Arial, sans-serif"
+        font-size="13"
+        font-weight="700"
+        fill="#FFFFFF">
+        BOS
+    </text>
+
+    <!-- Trend Arrow -->
+    <line
+        x1="370"
+        y1="70"
+        x2="435"
+        y2="40"
+        stroke="#16A34A"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+    <polygon
+        points="435,40 424,38 429,48"
+        fill="#16A34A"/>
+
+    <!-- Explanation -->
+    <text
+        x="250"
+        y="280"
+        text-anchor="middle"
+        font-family="Inter, Arial, sans-serif"
+        font-size="14"
+        fill="#6B7280">
+        Price breaks above the previous swing high,
+    </text>
+
+    <text
+        x="250"
+        y="300"
+        text-anchor="middle"
+        font-family="Inter, Arial, sans-serif"
+        font-size="14"
+        fill="#6B7280">
+        confirming bullish continuation.
+    </text>
+
+</svg>

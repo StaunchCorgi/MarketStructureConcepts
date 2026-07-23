@@ -1,0 +1,67 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import LessonCategory from "../../components/LessonCategory.astro";
+---
+
+<BaseLayout title="Learn Smart Money Concepts">
+
+<section class="learn-hero">
+
+    <div class="container">
+
+        <h1>Learn Smart Money Concepts</h1>
+
+        <p>
+            Structured lessons designed to help you understand market
+            structure, liquidity, order blocks and risk management.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="lesson-categories">
+
+<div class="container">
+
+<LessonCategory
+    title="Market Structure"
+    lessons={[
+    { title:"What is BOS?", href:"/learn/what-is-bos" },
+    { title:"What is CHoCH?", href:"/learn/what-is-choch" },
+    { title:"Market Structure Shift", href:"/learn/mss" }
+    ]}
+    />
+
+    <LessonCategory
+    title="Liquidity"
+    lessons={[
+    { title:"Buy-side Liquidity", href:"/learn/bsl" },
+    { title:"Sell-side Liquidity", href:"/learn/ssl" },
+    { title:"Liquidity Sweeps", href:"/learn/liquidity-sweeps" }
+    ]}
+    />
+
+    <LessonCategory
+    title="Price Delivery"
+    lessons={[
+    { title:"Order Blocks", href:"/learn/order-blocks" },
+    { title:"Fair Value Gaps", href:"/learn/fvg" },
+    { title:"Premium & Discount", href:"/learn/premium-discount" }
+    ]}
+    />
+
+    <LessonCategory
+    title="Trading"
+    lessons={[
+    { title:"Trading Plan", href:"/learn/trading-plan" },
+    { title:"Risk Management", href:"/learn/risk-management" },
+    { title:"Trading Psychology", href:"/learn/psychology" }
+    ]}
+/>
+
+</div>
+
+</section>
+
+</BaseLayout>

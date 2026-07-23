@@ -1,0 +1,29 @@
+---
+const navigation = [
+  { name: 'Home', href: '/' },
+  { name: 'Learn', href: '/learn' },
+  { name: 'Broker', href: '/broker' },
+  { name: 'About', href: '/about' },
+];
+---
+
+<header class="navbar">
+
+    <div class="container">
+        <a href="/" class="logo">
+            Market Structure Concepts
+        </a>
+        <nav>
+            <ul class="nav-links">
+                {navigation.map((item) => (
+                    <li>
+                        <a href={item.href}>{item.name}</a>
+                    </li>
+                ))}
+            </ul>
+        </nav>
+
+        <a href="/broker" class="cta">Start Trading</a>
+    </div>
+
+</header>

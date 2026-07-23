@@ -1,0 +1,66 @@
+---
+import "../styles/lesson.css";
+import BaseLayout from "./BaseLayout.astro";
+
+interface Props {
+    title: string;
+    description: string;
+    difficulty: string;
+    readTime: string;
+}
+
+const {
+    title,
+    description,
+    difficulty,
+    readTime
+} = Astro.props;
+---
+
+<BaseLayout title={title}>
+
+<main class="lesson">
+
+    <div class="container">
+
+        <slot name="illustration" />
+
+        <header class="lesson-header">
+
+            <span class="lesson-badge">
+                📚 Lesson
+            </span>
+
+            <h1>{title}</h1>
+
+            <p class="lesson-description">
+                {description}
+            </p>
+
+            <div class="lesson-meta">
+
+                <span class="difficulty">
+                    {difficulty}
+                </span>
+
+                <span class="reading-time">
+                    🕒 {readTime}
+                </span>
+
+            </div>
+
+        </header>
+
+        <article class="lesson-content">
+
+            <slot />
+
+        </article>
+
+        <slot name="nextLesson" />
+
+    </div>
+
+</main>
+
+</BaseLayout>

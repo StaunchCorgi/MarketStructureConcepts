@@ -1,0 +1,243 @@
+@import "./design-tokens.css";
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    color: #222;
+    background-color: #ffffff;
+
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+ul{
+    list-style: none;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 2rem;
+}
+.navbar{
+    background: #ffffff;
+    padding: 1.3rem 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.navbar .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.nav-links{
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a{
+    transition:2s;
+}
+
+.nav-links a:hover{
+    color: #2563eb;
+}
+
+.cta{
+    background: #2563eb;
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.cta:hover{
+    background: #1e40af;
+}
+
+.hero{
+    text-align: center;
+    padding: 6rem 0;
+}
+
+.hero-badge{
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: #eef4ff;
+    color: #2563eb;
+    border-radius: 999px;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+.hero h1{
+    font-size: 3rem;
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+}
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+  color: #666;
+}
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.btn {
+  padding: 0.9rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.btn-primary {
+  background: #2563eb;
+  color: white;
+}
+.btn-secondary {
+  border: 1px solid #2563eb;
+  color: #2563eb;
+}
+
+.featured-lessons{
+    padding:5rem 0;
+}
+
+.featured-lessons h2{
+    text-align:center;
+    font-size:2.2rem;
+}
+
+.featured-lessons p{
+    text-align:center;
+    color:#666;
+    margin:1rem 0 3rem;
+}
+
+.lesson-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:2rem;
+}
+
+.lesson-card{
+
+    padding:2rem;
+
+    border:1px solid #e5e7eb;
+
+    border-radius:12px;
+
+    transition:.25s;
+
+    display:block;
+}
+
+.lesson-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+}
+
+.lesson-icon{
+
+    font-size:2rem;
+
+    margin-bottom:1rem;
+}
+
+.lesson-card h3{
+
+    margin-bottom:.8rem;
+}
+
+.lesson-card p{
+
+    text-align:left;
+
+    margin-bottom:2rem;
+}
+
+.lesson-card span{
+
+    color:#2563eb;
+
+    font-weight:bold;
+}
+.learn-hero{
+    padding:5rem 0;
+    text-align:center;
+}
+
+.learn-hero h1{
+    font-size:3rem;
+    margin-bottom:1rem;
+}
+
+.learn-hero p{
+    max-width:650px;
+    margin:auto;
+    color:#666;
+    line-height:1.7;
+}
+
+.lesson-categories{
+    padding-bottom:5rem;
+}
+
+.lesson-category{
+    margin-bottom:4rem;
+}
+
+.lesson-category h2{
+    margin-bottom:1.5rem;
+    font-size:2rem;
+}
+
+.lesson-links{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:1rem;
+}
+
+.lesson-link{
+
+    padding:1.2rem;
+
+    border:1px solid #e5e7eb;
+
+    border-radius:10px;
+
+    transition:.2s;
+
+    font-weight:600;
+}
+
+.lesson-link:hover{
+
+    background:#2563eb;
+
+    color:white;
+}

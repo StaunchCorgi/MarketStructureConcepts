@@ -1,0 +1,73 @@
+---
+import LessonCard from './LessonCard.astro';
+
+const lessons = [
+  {
+    title: "What is BOS?",
+    description: "Understand how Break of Structure confirms trend continuation.",
+    icon: "📈",
+    href: "/learn/what-is-bos"
+  },
+  {
+    title: "What is CHoCH?",
+    description: "Learn how Change of Character can signal reversals.",
+    icon: "🔄",
+    href: "/learn/what-is-choch"
+  },
+  {
+    title: "Order Blocks",
+    description: "Discover how institutions leave footprints in the market.",
+    icon: "📦",
+    href: "/learn/order-block"
+  },
+  {
+    title: "Liquidity",
+    description: "Learn why price hunts liquidity before making major moves.",
+    icon: "💧",
+    href: "/learn/liquidity"
+  },
+  {
+    title: "Fair Value Gaps",
+    description: "Understand imbalances and why price revisits them.",
+    icon: "⚡",
+    href: "/learn/fair-value-gap"
+  },
+  {
+    title: "Trading Plan",
+    description: "Build a rule-based trading plan you can follow consistently.",
+    icon: "📋",
+    href: "/learn/trading-plan"
+  }
+];
+---
+
+<section class="featured-lessons">
+
+    <div class="container">
+
+        <h2>Featured Lessons</h2>
+
+        <p>
+            Start with these beginner-friendly concepts.
+        </p>
+
+        <div class="lesson-grid">
+
+            {
+                lessons.map(lesson => (
+
+                    <LessonCard
+                        title={lesson.title}
+                        description={lesson.description}
+                        icon={lesson.icon}
+                        href={lesson.href}
+                    />
+
+                ))
+            }
+
+        </div>
+
+    </div>
+
+</section>

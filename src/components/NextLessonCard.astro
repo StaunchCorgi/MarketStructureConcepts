@@ -1,0 +1,43 @@
+---
+interface Props{
+    title:string;
+    description:string;
+    href:string;
+}
+
+const{
+    title,
+    description,
+    href
+}=Astro.props;
+---
+
+<section class="next-lesson">
+
+    <h2>Continue Learning</h2>
+
+    <a
+        href={href}
+        class="next-card">
+
+        <div>
+
+            <span class="next-label">
+                Next Lesson
+            </span>
+
+            <h3>{title}</h3>
+
+            <p>{description}</p>
+
+        </div>
+
+        <span class="next-arrow">
+
+            →
+
+        </span>
+
+    </a>
+
+</section>

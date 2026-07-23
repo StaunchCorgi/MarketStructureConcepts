@@ -1,0 +1,27 @@
+---
+interface Props {
+  title?: string;
+  lessons:{
+    title?: string;
+    href?: string;
+  }[];
+}
+
+const { title ,lessons } = Astro.props;
+
+---
+
+<section class="lesson-category"> 
+    <h2>{title}</h2>
+    <div class="lesson-links">
+        {
+            lessons.map(lesson => (
+                <a href={lesson.href} class="lesson-link">
+                    {lesson.title}
+                </a>
+            ))
+        }
+
+    </div>
+
+</section>
