@@ -8,6 +8,8 @@ import NextLessonCard from "../../components/NextLessonCard.astro";
     description="Learn why liquidity drives the financial markets, where it forms, and how Smart Money uses it to enter and exit positions."
     difficulty="Beginner"
     readTime="7 min"
+     previousTitle="Order Blocks"
+    previousHref="/learn/what-is-order-block"
 >
 
     <!-- Introduction -->
@@ -281,11 +283,24 @@ import NextLessonCard from "../../components/NextLessonCard.astro";
 
     </section>
 
-    <NextLessonCard
-        slot="nextLesson"
-        title="What is a Fair Value Gap?"
-        description="Learn how Fair Value Gaps form and why institutions often revisit these price imbalances."
-        href="/learn/what-is-fvg"
-    />
+  <section class="lesson-navigation">
+
+    <a href="/learn/what-is-order-block" class="lesson-nav previous">
+
+        <span class="nav-label">← Previous Lesson</span>
+
+        <h3>What is an Order Block?</h3>
+
+    </a>
+
+    <a href="/learn/what-is-fvg" class="lesson-nav next">
+
+        <span class="nav-label">Next Lesson →</span>
+
+        <h3>What is a Fair Value Gap?</h3>
+
+    </a>
+
+</section>
 
 </LessonLayout>

@@ -8,6 +8,8 @@ import NextLessonCard from "../../components/NextLessonCard.astro";
     description="Learn what an Order Block is, why institutions create them, and how to use them to find high-probability trade entries."
     difficulty="Beginner"
     readTime="7 min"
+    previousTitle="Change of Character (CHoCH)"
+    previousHref="/learn/what-is-choch"
 >
 
     <!-- Introduction -->
@@ -280,11 +282,23 @@ import NextLessonCard from "../../components/NextLessonCard.astro";
 
     </section>
 
-    <NextLessonCard
-        slot="nextLesson"
-        title="Why Liquidity Matters"
-        description="Discover why liquidity drives the market and why institutions target areas where traders place their stop losses."
-        href="/learn/what-is-liquidity"
-    />
+  <section class="lesson-navigation">
 
+    <a href="/learn/what-is-choch" class="lesson-nav previous">
+
+        <span class="nav-label">← Previous Lesson</span>
+
+        <h3>Change of Character</h3>
+
+    </a>
+
+    <a href="/learn/what-is-liquidity" class="lesson-nav next">
+
+        <span class="nav-label">Next Lesson →</span>
+
+        <h3>What is Liquidity?</h3>
+
+    </a>
+
+</section>
 </LessonLayout>

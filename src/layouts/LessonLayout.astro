@@ -7,13 +7,17 @@ interface Props {
     description: string;
     difficulty: string;
     readTime: string;
+    previousTitle?: string;
+    previousHref?: string;
 }
 
 const {
     title,
     description,
     difficulty,
-    readTime
+    readTime,
+    previousTitle,
+    previousHref
 } = Astro.props;
 ---
 
@@ -22,6 +26,9 @@ const {
 <main class="lesson">
 
     <div class="container">
+         <a href="/learn" class="back-link">
+            ← All Lessons
+        </a>
 
         <slot name="illustration" />
 

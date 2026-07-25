@@ -8,6 +8,8 @@ import NextLessonCard from "../../components/NextLessonCard.astro";
     description="Learn what a Fair Value Gap is, how price imbalances are created, and why traders use them to identify high-probability retracement zones."
     difficulty="Intermediate"
     readTime="8 min"
+    previousTitle="Liquidity"
+    previousHref="/learn/what-is-liquidity"
 >
 
     <!-- Introduction -->
@@ -269,11 +271,24 @@ import NextLessonCard from "../../components/NextLessonCard.astro";
 
     </section>
 
-    <NextLessonCard
-        slot="nextLesson"
-        title="How to Build a Trading Plan"
-        description="Bring together market structure, liquidity, Order Blocks and Fair Value Gaps into a complete trading process."
-        href="/learn/how-to-build-a-trading-plan"
-    />
+    <section class="lesson-navigation">
+
+    <a href="/learn/what-is-liquidity" class="lesson-nav previous">
+
+        <span class="nav-label">← Previous Lesson</span>
+
+        <h3>What is Liquidity?</h3>
+
+    </a>
+
+    <a href="/learn/how-to-build-a-trading-plan" class="lesson-nav next">
+
+        <span class="nav-label">Next Lesson →</span>
+
+        <h3>How to Build a Trading Plan</h3>
+
+    </a>
+
+</section>
 
 </LessonLayout>
