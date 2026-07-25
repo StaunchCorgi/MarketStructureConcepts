@@ -3,201 +3,348 @@ import "../../styles/learn.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import LessonCategory from "../../components/LessonCategory.astro";
 ---
-<!-- ===================================
-COURSE PROGRESS
-=================================== -->
+
 <BaseLayout title="Learn Smart Money Concepts">
 
-<!-- ===================================
-HERO
-=================================== 
+    <!-- ===================================
+    HERO
+    =================================== -->
 
-<section class="learn-hero">
+    <section class="learn-hero">
 
-    <div class="container">
+        <div class="container">
 
-        <span class="hero-badge">
+            <span class="hero-badge">
+                🎓 Blue Nation Academy
+            </span>
 
-            🎓 Blue Nation Academy
+            <h1>
+                Master Smart Money Concepts
+            </h1>
 
-        </span>
+            <p>
+                Learn institutional trading through structured,
+                beginner-friendly lessons covering Market Structure,
+                Liquidity, Fair Value Gaps, Order Blocks, and complete
+                trade execution.
+            </p>
 
-        <h1>
+            <div class="hero-buttons">
 
-            Master Smart Money Concepts
+                <a
+                    href="/learn/what-is-bos"
+                    class="primary-button">
 
-        </h1>
+                    🚀 Start Learning
 
-        <p>
+                </a>
 
-            Learn institutional trading from the ground up.
-            Follow our structured learning path covering Market
-            Structure, Liquidity, Fair Value Gaps, Order Blocks,
-            and complete trade execution.
+                <a
+                    href="YOUR_AFFILIATE_LINK"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="secondary-button">
 
-        </p>
+                    📈 Open Free Demo
 
-        <div class="hero-stats">
-
-            <div>
-
-                <strong>6</strong>
-
-                <span>Core Lessons</span>
-
-            </div>
-
-            <div>
-
-                <strong>60+</strong>
-
-                <span>Minutes</span>
-
-            </div>
-
-            <div>
-
-                <strong>100%</strong>
-
-                <span>Free</span>
+                </a>
 
             </div>
 
         </div>
 
-        <div class="hero-buttons">
+    </section>
 
-            <a href="#learning-path" class="primary-button">
+    <!-- ===================================
+    WHY LEARN SMC
+    =================================== -->
 
-                🚀 Start Learning
+    <section class="why-smc">
 
-            </a>
+        <div class="container">
+
+            <h2>
+                Why Learn Smart Money Concepts?
+            </h2>
+
+            <div class="benefits">
+
+                <div class="benefit">
+
+                    <div class="icon">📈</div>
+
+                    <h3>Understand Market Structure</h3>
+
+                    <p>
+                        Learn how professional traders identify trend
+                        continuation and market reversals.
+                    </p>
+
+                </div>
+
+                <div class="benefit">
+
+                    <div class="icon">🎯</div>
+
+                    <h3>Improve Trade Entries</h3>
+
+                    <p>
+                        Combine Liquidity, Fair Value Gaps and Order
+                        Blocks to build high-probability trade setups.
+                    </p>
+
+                </div>
+
+                <div class="benefit">
+
+                    <div class="icon">🛡️</div>
+
+                    <h3>Trade With Confidence</h3>
+
+                    <p>
+                        Build a complete execution plan instead of
+                        relying solely on indicators.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================
+    COURSE PROGRESS
+    =================================== -->
+
+    <section class="course-progress">
+
+        <div class="container">
+
+            <div class="progress-header">
+
+                <h2>
+                    Complete the Course
+                </h2>
+
+            </div>
+
+            <div class="progress-card">
+
+                <div class="progress-info">
+
+                    <h3>Course Progress</h3>
+
+                    <p>
+                        6 Core Lessons • Beginner → Intermediate
+                    </p>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div class="progress-fill"></div>
+
+                </div>
+
+                <div class="progress-percentage">
+
+                    0% Complete
+
+                </div>
+
+            </div>
+
+            <div class="lesson-progress">
+
+                <a
+                    href="/learn/what-is-bos"
+                    class="lesson-node active">
+
+                    <div class="lesson-number">1</div>
+
+                    <h4>Break of Structure</h4>
+
+                    <span>BOS</span>
+
+                </a>
+
+                <div class="connector"></div>
+
+                <a
+                    href="/learn/what-is-choch"
+                    class="lesson-node">
+
+                    <div class="lesson-number">2</div>
+
+                    <h4>CHoCH</h4>
+
+                    <span>Market Reversal</span>
+
+                </a>
+
+                <div class="connector"></div>
+
+                <a
+                    href="/learn/what-is-liquidity"
+                    class="lesson-node">
+
+                    <div class="lesson-number">3</div>
+
+                    <h4>Liquidity</h4>
+
+                    <span>Buy-side & Sell-side</span>
+
+                </a>
+
+                <div class="connector"></div>
+
+                <a
+                    href="/learn/what-is-fair-value-gap"
+                    class="lesson-node">
+
+                    <div class="lesson-number">4</div>
+
+                    <h4>Fair Value Gap</h4>
+
+                    <span>Price Imbalance</span>
+
+                </a>
+
+                <div class="connector"></div>
+
+                <a
+                    href="/learn/what-is-order-block"
+                    class="lesson-node">
+
+                    <div class="lesson-number">5</div>
+
+                    <h4>Order Block</h4>
+
+                    <span>Institutional Zones</span>
+
+                </a>
+
+                <div class="connector"></div>
+
+                <a
+                    href="/learn/how-to-build-a-trading-plan"
+                    class="lesson-node">
+
+                    <div class="lesson-number">6</div>
+
+                    <h4>Trading Plan</h4>
+
+                    <span>Execution</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================
+    COURSE MODULES
+    =================================== -->
+
+    <section class="lesson-categories">
+
+        <div class="container">
+
+            <h2>
+                Course Modules
+            </h2>
+
+            <p>
+                Study each topic in order to build a complete
+                Smart Money trading foundation.
+            </p>
+
+            <LessonCategory
+                title="📈 Market Structure"
+                lessons={[
+                    {
+                        title: "What is BOS?",
+                        href: "/learn/what-is-bos"
+                    },
+                    {
+                        title: "What is CHoCH?",
+                        href: "/learn/what-is-choch"
+                    }
+                ]}
+            />
+
+            <LessonCategory
+                title="💧 Liquidity"
+                lessons={[
+                    {
+                        title: "What is Liquidity?",
+                        href: "/learn/what-is-liquidity"
+                    }
+                ]}
+            />
+
+            <LessonCategory
+                title="⚡ Price Delivery"
+                lessons={[
+                    {
+                        title: "What is a Fair Value Gap?",
+                        href: "/learn/what-is-fair-value-gap"
+                    },
+                    {
+                        title: "What is an Order Block?",
+                        href: "/learn/what-is-order-block"
+                    }
+                ]}
+            />
+
+            <LessonCategory
+                title="🎯 Trading"
+                lessons={[
+                    {
+                        title: "How to Build a Trading Plan",
+                        href: "/learn/how-to-build-a-trading-plan"
+                    }
+                ]}
+            />
+
+        </div>
+
+    </section>
+
+    <!-- ===================================
+    CALL TO ACTION
+    =================================== -->
+
+    <section class="academy-cta">
+
+        <div class="container">
+
+            <h2>
+                Ready to Practice?
+            </h2>
+
+            <p>
+                The best traders learn by applying concepts on live
+                charts. Open a free demo account and practise
+                everything you've learned without risking real money.
+            </p>
 
             <a
-                href="YOUR_AFFILIATE_LINK"
+                href="https://record.partners.easy-markets.com/_GAQmER3GaXxoP3wYGGIoeWNd7ZgqdRLk/1/"
+                class="primary-button"
                 target="_blank"
-                rel="noopener noreferrer"
-                class="secondary-button">
+                rel="noopener noreferrer">
 
-                📈 Open Demo Account
-
-            </a>
-
-        </div>
-
-    </div>
-
-</section> -->
-    
-<section class="course-progress">
-
-    <div class="container">
-
-        <div class="progress-header">
-
-            <h2>Complete the Academy</h2>
-
-        </div>
-
-        <div class="progress-card">
-
-            <div class="progress-info">
-
-                <h3>Course Progress</h3>
-
-                <p>6 Core Lessons • Beginner → Intermediate</p>
-
-            </div>
-
-            <div class="progress-bar">
-
-                <div class="progress-fill"></div>
-
-            </div>
-
-            <div class="progress-percentage">
-
-                0% Complete
-
-            </div>
-
-        </div>
-
-        <div class="lesson-progress">
-
-            <a href="/learn/what-is-bos" class="lesson-node active">
-
-                <div class="lesson-number">1</div>
-
-                <h4>Break of Structure</h4>
-
-                <span>BOS</span>
-
-            </a>
-
-            <div class="connector"></div>
-
-            <a href="/learn/what-is-choch" class="lesson-node">
-
-                <div class="lesson-number">2</div>
-
-                <h4>CHoCH</h4>
-
-                <span>Market Reversal</span>
-
-            </a>
-
-            <div class="connector"></div>
-
-            <a href="/learn/what-is-liquidity" class="lesson-node">
-
-                <div class="lesson-number">3</div>
-
-                <h4>Liquidity</h4>
-
-                <span>Buy-side & Sell-side</span>
-
-            </a>
-
-            <div class="connector"></div>
-
-            <a href="/learn/what-is-fair-value-gap" class="lesson-node">
-
-                <div class="lesson-number">4</div>
-
-                <h4>Fair Value Gap</h4>
-
-                <span>Price Imbalance</span>
-
-            </a>
-
-            <div class="connector"></div>
-
-            <a href="/learn/what-is-order-block" class="lesson-node">
-
-                <div class="lesson-number">5</div>
-
-                <h4>Order Block</h4>
-
-                <span>Institutional Zones</span>
-
-            </a>
-
-            <div class="connector"></div>
-
-            <a href="/learn/how-to-build-a-trading-plan" class="lesson-node">
-
-                <div class="lesson-number">6</div>
-
-                <h4>Trading Plan</h4>
-
-                <span>Execution</span>
+                🚀 Open Free Demo Account
 
             </a>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
 </BaseLayout>
